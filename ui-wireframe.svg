@@ -1,0 +1,208 @@
+<svg viewBox="0 0 1360 940" xmlns="http://www.w3.org/2000/svg" font-family="'Hiragino Sans', 'Yu Gothic', sans-serif">
+  <rect x="0" y="0" width="1360" height="940" fill="#F1EEEE"/>
+
+  <!-- ============ Panel titles ============ -->
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#1C1E26">① ログイン画面（/login）</text>
+  <text x="468" y="28" font-size="15" font-weight="700" fill="#1C1E26">② ダッシュボード（/）</text>
+  <text x="912" y="28" font-size="15" font-weight="700" fill="#1C1E26">③ アラート一覧（/alerts）</text>
+  <text x="24" y="486" font-size="15" font-weight="700" fill="#1C1E26">④ アラート詳細（/alerts/:id）</text>
+  <text x="468" y="486" font-size="15" font-weight="700" fill="#1C1E26">⑤ 設定（/settings）</text>
+
+  <!-- ============ ① Login ============ -->
+  <g transform="translate(24,44)">
+    <rect x="0" y="0" width="424" height="410" rx="10" fill="#F7F5F5" stroke="#E0DCDC"/>
+    <rect x="112" y="90" width="200" height="230" rx="12" fill="#FFFFFF" stroke="#E9E5E5"/>
+    <circle cx="184" cy="128" r="8" fill="#DC2626"/>
+    <text x="198" y="132" font-size="11" font-weight="700" fill="#1C1E26">SentinelPay</text>
+
+    <text x="132" y="166" font-size="9" fill="#8A8F98">メールアドレス</text>
+    <rect x="132" y="172" width="160" height="20" rx="5" fill="#FFFFFF" stroke="#D6D1D1"/>
+    <text x="140" y="186" font-size="9" fill="#4A4A4F">demo@sentinelpay.app</text>
+
+    <text x="132" y="208" font-size="9" fill="#8A8F98">パスワード</text>
+    <rect x="132" y="214" width="160" height="20" rx="5" fill="#FFFFFF" stroke="#D6D1D1"/>
+    <text x="140" y="228" font-size="9" fill="#4A4A4F">••••••••••</text>
+
+    <rect x="132" y="246" width="160" height="24" rx="6" fill="#DC2626"/>
+    <text x="212" y="262" font-size="10" fill="#FFFFFF" text-anchor="middle" font-weight="700">ログイン</text>
+
+    <text x="212" y="292" font-size="8" fill="#8A8F98" text-anchor="middle">デモ用アカウントが入力済みです。</text>
+  </g>
+
+  <!-- ============ ② Dashboard ============ -->
+  <g transform="translate(468,44)">
+    <rect x="0" y="0" width="424" height="410" rx="10" fill="#F7F5F5" stroke="#E0DCDC"/>
+    <rect x="0" y="0" width="424" height="36" fill="#1C1E26"/>
+    <circle cx="18" cy="18" r="7" fill="#DC2626"/>
+    <text x="30" y="21" font-size="10" font-weight="700" fill="#FFFFFF">SentinelPay</text>
+    <text x="150" y="20" font-size="7" fill="#FFFFFF" font-weight="700">ダッシュボード</text>
+    <text x="216" y="20" font-size="7" fill="#B7B7BC">アラート一覧</text>
+    <text x="280" y="20" font-size="7" fill="#B7B7BC">設定</text>
+
+    <rect x="12" y="46" width="400" height="24" rx="6" fill="#FDE7E7" stroke="#F3B9B9"/>
+    <text x="20" y="62" font-size="7" fill="#9C2020">重大なアラートが2件あります。確認する →</text>
+
+    <rect x="12" y="78" width="128" height="54" rx="6" fill="#FFFFFF" stroke="#E9E5E5"/>
+    <text x="20" y="92" font-size="7" fill="#8A8F98">総アラート件数</text>
+    <text x="20" y="112" font-size="13" font-weight="700" fill="#1C1E26">4件</text>
+
+    <rect x="148" y="78" width="128" height="54" rx="6" fill="#FFFFFF" stroke="#E9E5E5"/>
+    <text x="156" y="92" font-size="7" fill="#8A8F98">今月の購入合計</text>
+    <text x="156" y="112" font-size="13" font-weight="700" fill="#1C1E26">¥58,200</text>
+
+    <rect x="284" y="78" width="128" height="54" rx="6" fill="#FFFFFF" stroke="#E9E5E5"/>
+    <text x="292" y="92" font-size="7" fill="#8A8F98">今月のアラート</text>
+    <text x="292" y="112" font-size="13" font-weight="700" fill="#DC2626">3件</text>
+
+    <rect x="12" y="140" width="400" height="110" rx="8" fill="#FFFFFF" stroke="#E9E5E5"/>
+    <text x="20" y="156" font-size="8" font-weight="700" fill="#1C1E26">直近14日間のアラート推移</text>
+    <polyline points="30,230 60,225 90,228 120,205 150,215 180,180 210,200 240,160 270,190 300,150 330,175 360,140 390,165" fill="none" stroke="#DC2626" stroke-width="2"/>
+
+    <rect x="12" y="258" width="400" height="140" rx="8" fill="#FFFFFF" stroke="#E9E5E5"/>
+    <text x="20" y="274" font-size="8" font-weight="700" fill="#1C1E26">最近のアラート</text>
+    <circle cx="24" cy="292" r="3" fill="#DC2626"/>
+    <text x="34" y="295" font-size="7" fill="#1C1E26">占い・診断アプリ / ¥18,000</text>
+    <circle cx="24" cy="312" r="3" fill="#D97706"/>
+    <text x="34" y="315" font-size="7" fill="#1C1E26">動画配信アプリ / 深夜3:14</text>
+    <circle cx="24" cy="332" r="3" fill="#DC2626"/>
+    <text x="34" y="335" font-size="7" fill="#1C1E26">ゲームアプリ / ¥29,800</text>
+    <text x="20" y="386" font-size="7" fill="#DC2626" font-weight="700">すべて見る →</text>
+  </g>
+
+  <!-- ============ ③ Alerts list ============ -->
+  <g transform="translate(912,44)">
+    <rect x="0" y="0" width="424" height="410" rx="10" fill="#F7F5F5" stroke="#E0DCDC"/>
+    <rect x="0" y="0" width="424" height="36" fill="#1C1E26"/>
+    <circle cx="18" cy="18" r="7" fill="#DC2626"/>
+    <text x="30" y="21" font-size="10" font-weight="700" fill="#FFFFFF">SentinelPay</text>
+
+    <rect x="12" y="48" width="400" height="70" rx="6" fill="#FFFFFF" stroke="#E9E5E5"/>
+    <text x="20" y="62" font-size="7" fill="#8A8F98">重大度</text>
+    <rect x="20" y="66" width="70" height="16" rx="4" fill="#FFFFFF" stroke="#D6D1D1"/>
+    <text x="150" y="62" font-size="7" fill="#8A8F98">カテゴリ</text>
+    <rect x="150" y="66" width="80" height="16" rx="4" fill="#FFFFFF" stroke="#D6D1D1"/>
+    <text x="290" y="62" font-size="7" fill="#8A8F98">検索</text>
+    <rect x="290" y="66" width="110" height="16" rx="4" fill="#FFFFFF" stroke="#D6D1D1"/>
+    <text x="20" y="100" font-size="7" fill="#8A8F98">開始日〜終了日</text>
+    <rect x="20" y="104" width="90" height="16" rx="4" fill="#FFFFFF" stroke="#D6D1D1"/>
+    <rect x="118" y="104" width="90" height="16" rx="4" fill="#FFFFFF" stroke="#D6D1D1"/>
+    <rect x="340" y="100" width="60" height="18" rx="5" fill="#DC2626"/>
+    <text x="370" y="112" font-size="7" fill="#FFFFFF" text-anchor="middle" font-weight="700">CSV出力</text>
+
+    <text x="20" y="134" font-size="7" fill="#8A8F98">4件のアラート</text>
+
+    <g transform="translate(12,142)">
+      <rect x="0" y="0" width="400" height="58" rx="6" fill="#FFFFFF" stroke="#E9E5E5"/>
+      <rect x="8" y="10" width="24" height="12" rx="3" fill="#FDE7E7"/>
+      <text x="20" y="19" font-size="6" fill="#9C2020" text-anchor="middle">重大</text>
+      <text x="40" y="20" font-size="7.5" font-weight="700" fill="#1C1E26">ゲームアプリ ドラゴンクエスト</text>
+      <text x="40" y="34" font-size="6.5" fill="#8A8F98">金額が通常より大幅に高い</text>
+      <text x="392" y="20" font-size="7.5" font-weight="700" fill="#1C1E26" text-anchor="end">¥29,800</text>
+      <text x="392" y="34" font-size="6.5" fill="#8A8F98" text-anchor="end">7/18 21:40</text>
+    </g>
+
+    <g transform="translate(12,206)">
+      <rect x="0" y="0" width="400" height="58" rx="6" fill="#FFFFFF" stroke="#E9E5E5"/>
+      <rect x="8" y="10" width="24" height="12" rx="3" fill="#FDE7E7"/>
+      <text x="20" y="19" font-size="6" fill="#9C2020" text-anchor="middle">重大</text>
+      <text x="40" y="20" font-size="7.5" font-weight="700" fill="#1C1E26">ゲームアプリ / 占い・診断アプリ</text>
+      <text x="40" y="34" font-size="6.5" fill="#8A8F98">金額が高い + 深夜の購入</text>
+      <text x="392" y="20" font-size="7.5" font-weight="700" fill="#1C1E26" text-anchor="end">¥18,000</text>
+      <text x="392" y="34" font-size="6.5" fill="#8A8F98" text-anchor="end">7/10 02:03</text>
+    </g>
+
+    <g transform="translate(12,270)">
+      <rect x="0" y="0" width="400" height="58" rx="6" fill="#FFFFFF" stroke="#E9E5E5"/>
+      <rect x="8" y="10" width="24" height="12" rx="3" fill="#FEF3E2"/>
+      <text x="20" y="19" font-size="6" fill="#92510A" text-anchor="middle">警告</text>
+      <text x="40" y="20" font-size="7.5" font-weight="700" fill="#1C1E26">動画配信アプリ</text>
+      <text x="40" y="34" font-size="6.5" fill="#8A8F98">普段と異なる時間帯の購入</text>
+      <text x="392" y="20" font-size="7.5" font-weight="700" fill="#1C1E26" text-anchor="end">¥1,200</text>
+      <text x="392" y="34" font-size="6.5" fill="#8A8F98" text-anchor="end">7/5 03:14</text>
+    </g>
+
+    <g transform="translate(12,334)">
+      <rect x="0" y="0" width="400" height="58" rx="6" fill="#FFFFFF" stroke="#E9E5E5"/>
+      <rect x="8" y="10" width="24" height="12" rx="3" fill="#F1F8E5"/>
+      <text x="20" y="19" font-size="6" fill="#3F6212" text-anchor="middle">注意</text>
+      <text x="40" y="20" font-size="7.5" font-weight="700" fill="#1C1E26">占い・診断アプリ</text>
+      <text x="40" y="34" font-size="6.5" fill="#8A8F98">初めて利用するカテゴリ</text>
+      <text x="392" y="20" font-size="7.5" font-weight="700" fill="#1C1E26" text-anchor="end">¥3,000</text>
+      <text x="392" y="34" font-size="6.5" fill="#8A8F98" text-anchor="end">6/29 14:22</text>
+    </g>
+  </g>
+
+  <!-- ============ ④ Alert detail ============ -->
+  <g transform="translate(24,502)">
+    <rect x="0" y="0" width="424" height="410" rx="10" fill="#F7F5F5" stroke="#E0DCDC"/>
+    <text x="16" y="24" font-size="7.5" fill="#DC2626" font-weight="700">← アラート一覧に戻る</text>
+
+    <rect x="16" y="36" width="392" height="90" rx="8" fill="#FFFFFF" stroke="#E9E5E5"/>
+    <text x="28" y="54" font-size="7" fill="#8A8F98">ゲームアプリ</text>
+    <text x="28" y="70" font-size="11" font-weight="700" fill="#1C1E26">ドラゴンクエスト / 課金パック</text>
+    <text x="28" y="84" font-size="7" fill="#8A8F98">7/18(土) 21:40</text>
+    <rect x="352" y="44" width="42" height="16" rx="4" fill="#FDE7E7"/>
+    <text x="373" y="55" font-size="6.5" fill="#9C2020" text-anchor="middle" font-weight="700">重大</text>
+    <text x="28" y="110" font-size="18" font-weight="700" fill="#1C1E26">¥29,800</text>
+
+    <rect x="16" y="136" width="392" height="150" rx="8" fill="#FFFFFF" stroke="#E9E5E5"/>
+    <text x="28" y="154" font-size="8" font-weight="700" fill="#1C1E26">検知理由</text>
+    <circle cx="32" cy="170" r="2.5" fill="#DC2626"/>
+    <text x="40" y="173" font-size="7" fill="#1C1E26">金額が通常より大幅に高い</text>
+
+    <text x="28" y="196" font-size="7" fill="#8A8F98">異常スコア</text>
+    <rect x="28" y="202" width="330" height="6" rx="3" fill="#F0EDED"/>
+    <rect x="28" y="202" width="270" height="6" rx="3" fill="#DC2626"/>
+    <text x="368" y="208" font-size="7" font-weight="700" fill="#1C1E26">82</text>
+
+    <rect x="28" y="222" width="356" height="46" rx="6" fill="#F7F5F5"/>
+    <text x="36" y="238" font-size="6.5" fill="#4A4A4F">複数の要因が重なっており、不正利用の可能性が</text>
+    <text x="36" y="250" font-size="6.5" fill="#4A4A4F">高いと判断されます。心当たりがない場合はご確認ください。</text>
+  </g>
+
+  <!-- ============ ⑤ Settings ============ -->
+  <g transform="translate(468,502)">
+    <rect x="0" y="0" width="424" height="410" rx="10" fill="#F7F5F5" stroke="#E0DCDC"/>
+
+    <rect x="16" y="16" width="392" height="176" rx="8" fill="#FFFFFF" stroke="#E9E5E5"/>
+    <text x="28" y="34" font-size="8" font-weight="700" fill="#1C1E26">検知ルール</text>
+
+    <text x="28" y="54" font-size="7" fill="#8A8F98">金額の異常判定しきい値（zスコア）: 2.5</text>
+    <rect x="28" y="60" width="356" height="4" rx="2" fill="#F0EDED"/>
+    <rect x="28" y="60" width="180" height="4" rx="2" fill="#DC2626"/>
+    <circle cx="208" cy="62" r="6" fill="#DC2626"/>
+
+    <text x="28" y="86" font-size="7" fill="#1C1E26" font-weight="700">深夜時間帯の検知</text>
+    <rect x="360" y="78" width="24" height="12" rx="6" fill="#DC2626"/>
+    <circle cx="378" cy="84" r="5" fill="#FFFFFF"/>
+
+    <text x="28" y="104" font-size="6.5" fill="#8A8F98">開始 23時 〜 終了 5時</text>
+
+    <text x="28" y="128" font-size="7" fill="#1C1E26" font-weight="700">新規カテゴリの検知</text>
+    <rect x="360" y="120" width="24" height="12" rx="6" fill="#DC2626"/>
+    <circle cx="378" cy="126" r="5" fill="#FFFFFF"/>
+
+    <rect x="28" y="150" width="100" height="22" rx="6" fill="#DC2626"/>
+    <text x="78" y="165" font-size="7" fill="#FFFFFF" text-anchor="middle" font-weight="700">ルールを保存</text>
+
+    <rect x="16" y="204" width="392" height="188" rx="8" fill="#FFFFFF" stroke="#E9E5E5"/>
+    <text x="28" y="222" font-size="8" font-weight="700" fill="#1C1E26">プロフィール・通知</text>
+
+    <text x="28" y="240" font-size="7" fill="#8A8F98">氏名</text>
+    <rect x="28" y="244" width="356" height="18" rx="5" fill="#FFFFFF" stroke="#D6D1D1"/>
+
+    <text x="28" y="276" font-size="7" fill="#8A8F98">メールアドレス</text>
+    <rect x="28" y="280" width="356" height="18" rx="5" fill="#FFFFFF" stroke="#D6D1D1"/>
+
+    <text x="28" y="314" font-size="7" fill="#1C1E26" font-weight="700">メールアラート</text>
+    <rect x="360" y="306" width="24" height="12" rx="6" fill="#DC2626"/>
+    <circle cx="378" cy="312" r="5" fill="#FFFFFF"/>
+
+    <text x="28" y="336" font-size="7" fill="#1C1E26" font-weight="700">重大なアラートのみ通知</text>
+    <rect x="360" y="328" width="24" height="12" rx="6" fill="#E5E1E1"/>
+    <circle cx="366" cy="334" r="5" fill="#FFFFFF"/>
+
+    <rect x="28" y="356" width="120" height="22" rx="6" fill="#DC2626"/>
+    <text x="88" y="371" font-size="7" fill="#FFFFFF" text-anchor="middle" font-weight="700">プロフィールを保存</text>
+  </g>
+</svg>
