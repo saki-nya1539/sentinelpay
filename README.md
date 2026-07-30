@@ -1,5 +1,7 @@
 # SentinelPay（センチネルペイ）
 
+![CI](https://github.com/saki-nya1539/sentinelpay/actions/workflows/ci.yml/badge.svg)
+
 **アプリ内購入の不正利用・異常検知アプリ**
 
 > 短期開発イベントに向けた練習用リポジトリ
@@ -106,6 +108,7 @@
 | 異常検知ロジック | ルールベースの統計処理（leave-one-out z-score・時間帯判定・新規カテゴリ判定） | 未接続時でも同等のUIを動作確認できる設計。将来的に機械学習ベースの異常検知への置き換えも想定 |
 | インフラ | サーバー：Render / Railway等、フロントエンド：Vercel等 | フロントエンドとバックエンドを別サービスとしてデプロイする構成を想定 |
 | バージョン管理 | Git / GitHub | チームでのコードレビュー・共同開発のため |
+| CI/CD | GitHub Actions | pushのたびにclient/serverそれぞれのビルド（型チェック含む）を自動実行し、継続的に検証 |
 
 ---
 
